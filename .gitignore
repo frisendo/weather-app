@@ -1,0 +1,17 @@
+# Dependencias
+node_modules/
+
+# Claves y variables de entorno (¡NUNCA subir a GitHub!)
+.env
+.env.local
+.env.*.local
+
+# Carpeta de build
+dist/
+
+# Sistema operativo y editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
